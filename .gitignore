@@ -1,13 +1,43 @@
-bower_components
-.DS_Store
-.sass-cache
-files_mf
-cgi_bin
-**/sass/*.css
-**/sass/config.rb
+# Dependencies
 node_modules
-npm-debug.log
-robots.txt
+bower_components
+
+# Build output
 dist/
 .tmp
+
+# OS noise
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.editorconfig
+
+# Sass
+.sass-cache
+**/sass/*.css
+**/sass/config.rb
+
+# Logs
+npm-debug.log
+*.log
+
+# Secrets
 aws_keys.json
+
+# Misc
+files_mf
+cgi_bin
+robots.txt
+pbcopy.save
